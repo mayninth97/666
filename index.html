@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>梦女模拟器</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- 开始游戏页面 -->
+        <div id="start-page" class="page">
+            <h1>梦女模拟器</h1>
+            <button id="start-button">开始游戏</button>
+        </div>
+
+        <!-- 游戏介绍页面 -->
+        <div id="intro-page" class="page hidden">
+            <div class="intro-content">
+                <p>你作为这个世界上最美丽的女孩，现在邀请五名男性陪你度过一个月的时光</p>
+                <p>你现在手头拥有5枚金币，请先合理邀请男性陪你生活</p>
+                <button id="continue-button">继续</button>
+            </div>
+        </div>
+
+        <!-- 购买选手页面 -->
+        <div id="buy-page" class="page hidden">
+            <div class="buy-header">
+                <h2>购买选手</h2>
+                <p>金币: <span id="gold">5</span></p>
+                <p>已购买: <span id="purchased-count">0</span>/5</p>
+            </div>
+            <div class="buy-content">
+                <div id="page-indicator">第 <span id="current-page">1</span>/5 页</div>
+                <div id="male-list" class="male-list"></div>
+                <div class="buy-controls">
+                    <button id="prev-page" disabled>上一页</button>
+                    <button id="next-page">下一页</button>
+                </div>
+            </div>
+            <button id="submit-button" class="hidden">提交</button>
+        </div>
+
+        <!-- 购买完成页面 -->
+        <div id="purchased-page" class="page hidden">
+            <h2>你的男星信息</h2>
+            <div id="purchased-list" class="purchased-list"></div>
+            <button id="start-life-button">开始生活</button>
+        </div>
+
+        <!-- 生活模拟页面 -->
+        <div id="life-page" class="page hidden">
+            <h2>30天生活模拟</h2>
+            <div class="day-counter">第 <span id="day-number">1</span>/30 天</div>
+            <div id="life-content" class="life-content"></div>
+            <button id="next-day-button">下一天</button>
+        </div>
+
+        <!-- 游戏结束页面 -->
+        <div id="end-page" class="page hidden">
+            <h2>游戏结束</h2>
+            <p>你已经完成了30天的奢华生活！</p>
+            <button id="restart-button">重新开始</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
